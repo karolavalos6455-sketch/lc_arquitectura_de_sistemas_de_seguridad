@@ -1,3 +1,4 @@
+# Trigger pipeline - DevSecOps Lab
 from flask import Flask, request, jsonify, abort, render_template
 import sqlite3
 import subprocess
